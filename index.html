@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ezequiel Montador de Móveis | Região Oeste da Grande São Paulo</title>
+  <meta
+    name="description"
+    content="Montagem e desmontagem de móveis em geral em toda a região oeste da Grande São Paulo. Atendimento rápido, profissional e com garantia. Peça seu orçamento pelo WhatsApp."
+  />
+  <meta name="theme-color" content="#0b192c" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ezequiel Montador de Móveis" />
+  <meta
+    property="og:description"
+    content="Montagem de guarda-roupas, cozinhas, camas, painéis e móveis em geral na região oeste da Grande São Paulo."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet.js CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Ezequiel Montador de Móveis - Início">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Ezequiel</strong>
+          <small>Montador de Móveis</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        aria-label="Abrir menu de navegação"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#sobre" class="nav-link">Diferenciais</a></li>
+          <li><a href="#area-atendimento" class="nav-link">Área de Atendimento</a></li>
+          <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+        <a
+          href="https://wa.me/5511949927255?text=Ol%C3%A1%20Ezequiel!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp btn-sm nav-cta"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          <span>Orçamento</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Atendimento em toda a Região Oeste da Grande SP
+          </div>
+
+          <h1 class="hero-title">
+            Montagem de Móveis com <span class="text-accent">Precisão</span>, Agilidade e Confiança
+          </h1>
+
+          <p class="hero-subtitle">
+            Comprou móveis novos ou vai se mudar? Conte com o <strong>Ezequiel Montador de Móveis</strong> para montagem, desmontagem e ajustes com acabamento impecável na sua casa ou empresa.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/5511949927255?text=Ol%C3%A1%20Ezequiel!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span>Pedir Orçamento no WhatsApp</span>
+            </a>
+            <a href="#area-atendimento" class="btn btn-outline-light btn-lg">
+              Ver Área de Atendimento
+            </a>
+          </div>
+
+          <ul class="hero-highlights">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Orçamento rápido pelo WhatsApp
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Ferramental profissional completo
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Atendimento residencial e comercial
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="images/ezequiel.webp" type="image/webp" />
+              <img
+                src="images/ezequiel.png"
+                alt="Ezequiel Montador de Móveis segurando parafusadeira profissional"
+                width="640"
+                height="640"
+                loading="eager"
+              />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-light" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">O que montamos</span>
+          <h2 class="section-title">Serviços de Montagem de Móveis</h2>
+          <p class="section-subtitle">
+            Montagem técnica para móveis novos comprados na internet ou em lojas físicas, além de desmontagem cuidadosa para mudanças.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="2" width="18" height="20" rx="2"/>
+                <line x1="12" y1="2" x2="12" y2="22"/>
+                <line x1="9" y1="10" x2="9" y2="14"/>
+                <line x1="15" y1="10" x2="15" y2="14"/>
+              </svg>
+            </div>
+            <h3>Guarda-Roupas e Closets</h3>
+            <p>
+              Montagem de guarda-roupas de casal, solteiro, portas de correr ou convencionais, com alinhamento fino de portas e gavetas.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="7" rx="1"/>
+                <rect x="2" y="14" width="20" height="7" rx="1"/>
+                <line x1="8" y1="3" x2="8" y2="10"/>
+                <line x1="16" y1="3" x2="16" y2="10"/>
+                <line x1="12" y1="14" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3>Cozinhas e Armários</h3>
+            <p>
+              Instalação de armários aéreos, balcões, paneleiros e gabinetes com nivelamento preciso e fixação segura na parede.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 4v16"/>
+                <path d="M2 8h18a2 2 0 0 1 2 2v10"/>
+                <path d="M2 17h20"/>
+                <path d="M6 8v9"/>
+              </svg>
+            </div>
+            <h3>Camas, Beliches e Dormitórios</h3>
+            <p>
+              Montagem de camas tradicionais, camas baú, bicamas, beliches, cômodas, penteadeiras e criados-mudos com firmeza total.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="12" rx="2"/>
+                <path d="M8 20h8"/>
+                <path d="M12 16v4"/>
+              </svg>
+            </div>
+            <h3>Painéis de TV e Salas</h3>
+            <p>
+              Fixação de painéis de TV, painéis ripados, racks, estantes, aparadores e mesas de jantar com nivelamento perfeito.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="4" rx="1"/>
+                <path d="M5 8v12"/>
+                <path d="M19 8v12"/>
+                <path d="M5 13h14"/>
+              </svg>
+            </div>
+            <h3>Escritório e Home Office</h3>
+            <p>
+              Montagem de escrivaninhas, mesas em L, estações de trabalho, estantes para livros, arquivos e cadeiras ergonômicas.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3>Desmontagem e Remontagem</h3>
+            <p>
+              Vai mudar de endereço? Desmontamos seus móveis com cuidado, organizando peças e ferragens para remontagem segura no novo local.
+            </p>
+          </article>
+        </div>
+
+        <div class="services-cta-bar">
+          <p>Comprou um móvel pela internet ou precisa de ajuda com um móvel específico?</p>
+          <a
+            href="https://wa.me/5511949927255?text=Ol%C3%A1%20Ezequiel!%20Gostaria%20de%20saber%20o%20valor%20para%20montar%20um%20m%C3%B3vel."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Consultar disponibilidade no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Choose Us Section -->
+    <section class="section section-white" id="sobre">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Por que escolher o Ezequiel</span>
+          <h2 class="section-title">Compromisso, Qualidade e Confiança</h2>
+          <p class="section-subtitle">
+            Cuidamos do seu móvel como se fosse nosso, garantindo estrutura firme, portas alinhadas e ambiente limpo após o serviço.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-number">01</div>
+            <h3>Pontualidade e Compromisso</h3>
+            <p>
+              Atendimento com horário combinado e comunicação transparente do início ao fim da montagem.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-number">02</div>
+            <h3>Acabamento Profissional</h3>
+            <p>
+              Regulagem precisa de dobradiças, corrediças telescópicas e trilhos para que tudo funcione suavemente.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-number">03</div>
+            <h3>Ferramental Adequado</h3>
+            <p>
+              Uso de parafusadeiras profissionais, níveis e brocas corretas para proteger MDF, MDP e alvenaria.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-number">04</div>
+            <h3>Orçamento Sem Surpresas</h3>
+            <p>
+              Envie a foto ou modelo do móvel pelo WhatsApp e receba o valor combinado antes de agendar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Area & Interactive Map Section -->
+    <section class="section section-light" id="area-atendimento">
+      <div class="container">
+        <div class="coverage-layout">
+          <div class="coverage-info">
+            <span class="section-tag">Onde atendemos</span>
+            <h2 class="section-title">Região Oeste da Grande São Paulo</h2>
+            <p class="coverage-text">
+              Atendimento ágil em domicílio e empresas por toda a <strong>região oeste da Grande São Paulo</strong> e arredores. Clique em uma cidade abaixo para centralizar no mapa ou fale diretamente pelo WhatsApp para confirmar seu bairro.
+            </p>
+
+            <div class="city-chips" id="cityChips" role="list" aria-label="Cidades atendidas">
+              <button type="button" class="city-chip active" data-city="osasco">Osasco</button>
+              <button type="button" class="city-chip" data-city="barueri">Barueri</button>
+              <button type="button" class="city-chip" data-city="carapicuiba">Carapicuíba</button>
+              <button type="button" class="city-chip" data-city="cotia">Cotia</button>
+              <button type="button" class="city-chip" data-city="taboao">Taboão da Serra</button>
+              <button type="button" class="city-chip" data-city="embu">Embu das Artes</button>
+              <button type="button" class="city-chip" data-city="itapevi">Itapevi</button>
+              <button type="button" class="city-chip" data-city="jandira">Jandira</button>
+              <button type="button" class="city-chip" data-city="parnaiba">Santana de Parnaíba</button>
+              <button type="button" class="city-chip" data-city="zona-oeste">Zona Oeste de SP</button>
+            </div>
+
+            <div class="coverage-cta">
+              <a
+                href="https://wa.me/5511949927255?text=Ol%C3%A1%20Ezequiel!%20Gostaria%20de%20confirmar%20atendimento%20no%20meu%20bairro."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                Confirmar atendimento no meu bairro
+              </a>
+            </div>
+          </div>
+
+          <div class="coverage-map-wrapper">
+            <div
+              id="map"
+              class="coverage-map"
+              role="region"
+              aria-label="Mapa interativo da área de atendimento na região oeste da Grande São Paulo"
+            ></div>
+            <p class="map-caption">
+              Área destacada representando a cobertura principal na Região Oeste da Grande SP.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-white" id="depoimentos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Avaliações</span>
+          <h2 class="section-title">O que dizem os clientes</h2>
+          <p class="section-subtitle">
+            Espaço reservado para avaliações e feedbacks de clientes atendidos na Região Oeste da Grande São Paulo.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card testimonial-placeholder">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial-quote">
+              “Em breve, depoimentos de clientes que contrataram a montagem de guarda-roupas, cozinhas e dormitórios.”
+            </p>
+            <div class="testimonial-author">
+              <span class="author-badge">Espaço para Depoimento</span>
+              <small>Osasco • Região Oeste</small>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-placeholder">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial-quote">
+              “Já utilizou nossos serviços? Envie sua avaliação pelo WhatsApp para ajudar outros clientes da região.”
+            </p>
+            <div class="testimonial-author">
+              <span class="author-badge">Espaço para Depoimento</span>
+              <small>Barueri • Região Oeste</small>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-placeholder">
+            <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="testimonial-quote">
+              “Compromisso com pontualidade, cuidado com o imóvel e acabamento de qualidade em cada montagem.”
+            </p>
+            <div class="testimonial-author">
+              <span class="author-badge">Espaço para Depoimento</span>
+              <small>Cotia / Carapicuíba • Região Oeste</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Contact / Conversion Section -->
+    <section class="section section-cta" id="contato">
+      <div class="container cta-box">
+        <div class="cta-content">
+          <span class="section-tag tag-light">Orçamento Rápido</span>
+          <h2>Pronto para montar seus móveis sem dor de cabeça?</h2>
+          <p>
+            Envie uma mensagem no WhatsApp com a <strong>foto ou modelo do móvel</strong> e o <strong>seu bairro</strong> para receber um orçamento rápido e agendar o melhor horário.
+          </p>
+          <div class="cta-actions">
+            <a
+              href="https://wa.me/5511949927255?text=Ol%C3%A1%20Ezequiel!%20Quero%20fazer%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg"
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span>Chamar no WhatsApp: (11) 94992-7255</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Ezequiel Montador de Móveis</h3>
+        <p>
+          Montagem e desmontagem de móveis em geral com qualidade, compromisso e confiança em toda a região oeste da Grande São Paulo.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Diferenciais</a></li>
+          <li><a href="#area-atendimento">Área de Atendimento</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <ul>
+          <li>
+            <strong>WhatsApp:</strong>
+            <a
+              href="https://wa.me/5511949927255"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              +55 11 94992-7255
+            </a>
+          </li>
+          <li><strong>Atendimento:</strong> Região Oeste da Grande SP</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear">2026</span> Ezequiel Montador de Móveis. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/5511949927255?text=Ol%C3%A1%20Ezequiel!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Falar com Ezequiel no WhatsApp"
+    title="Falar no WhatsApp"
+  >
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span class="whatsapp-float-label">Orçamento</span>
+  </a>
+
+  <!-- Leaflet.js -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
