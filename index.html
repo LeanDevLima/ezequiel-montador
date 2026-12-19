@@ -163,7 +163,7 @@
       </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Services & Real Portfolio Carousel Section -->
     <section class="section section-light" id="servicos">
       <div class="container">
         <div class="section-header">
@@ -174,95 +174,235 @@
           </p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="2" width="18" height="20" rx="2"/>
-                <line x1="12" y1="2" x2="12" y2="22"/>
-                <line x1="9" y1="10" x2="9" y2="14"/>
-                <line x1="15" y1="10" x2="15" y2="14"/>
-              </svg>
-            </div>
-            <h3>Guarda-Roupas e Closets</h3>
-            <p>
-              Montagem de guarda-roupas de casal, solteiro, portas de correr ou convencionais, com alinhamento fino de portas e gavetas.
+        <div
+          class="portfolio-carousel"
+          id="portfolioCarousel"
+          role="region"
+          aria-roledescription="carrossel"
+          aria-label="Portfólio de serviços reais de montagem de móveis"
+          tabindex="0"
+        >
+          <div class="carousel-toolbar">
+            <p class="carousel-hint">
+              <span class="carousel-badge-dot" aria-hidden="true"></span>
+              Fotos reais de montagens executadas
             </p>
-          </article>
+            <div class="carousel-controls">
+              <button
+                type="button"
+                class="carousel-btn"
+                id="carouselPrev"
+                aria-label="Slide anterior"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button
+                type="button"
+                class="carousel-btn"
+                id="carouselNext"
+                aria-label="Próximo slide"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="3" width="20" height="7" rx="1"/>
-                <rect x="2" y="14" width="20" height="7" rx="1"/>
-                <line x1="8" y1="3" x2="8" y2="10"/>
-                <line x1="16" y1="3" x2="16" y2="10"/>
-                <line x1="12" y1="14" x2="12" y2="21"/>
-              </svg>
-            </div>
-            <h3>Cozinhas e Armários</h3>
-            <p>
-              Instalação de armários aéreos, balcões, paneleiros e gabinetes com nivelamento preciso e fixação segura na parede.
-            </p>
-          </article>
+          <div class="carousel-viewport" id="carouselViewport">
+            <div class="carousel-track" id="carouselTrack">
+              <!-- Slide 1: Painel de TV (foto 1) -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="1 de 7: Painel de TV e Sala">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/painel-tv-1.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/painel-tv-1.jpg"
+                        alt="Painel de TV e rack montados e fixados na parede da sala"
+                        width="729"
+                        height="1280"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                    <span class="portfolio-variation">Painel montado</span>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Painel de TV</span>
+                    <h3>Painel de TV e Sala</h3>
+                    <p>
+                      Fixação segura de painéis de TV, racks e painéis ripados com acabamento alinhado e iluminação embutida.
+                    </p>
+                  </div>
+                </div>
+              </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2 4v16"/>
-                <path d="M2 8h18a2 2 0 0 1 2 2v10"/>
-                <path d="M2 17h20"/>
-                <path d="M6 8v9"/>
-              </svg>
-            </div>
-            <h3>Camas, Beliches e Dormitórios</h3>
-            <p>
-              Montagem de camas tradicionais, camas baú, bicamas, beliches, cômodas, penteadeiras e criados-mudos com firmeza total.
-            </p>
-          </article>
+              <!-- Slide 2: Painel de TV (foto 2 - luz acesa) -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="2 de 7: Painel de TV e Sala com iluminação acesa">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/painel-tv-2.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/painel-tv-2.jpg"
+                        alt="Painel de TV em outro ângulo com iluminação superior embutida acesa"
+                        width="828"
+                        height="1193"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                    <span class="portfolio-variation">Luz superior acesa</span>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Painel de TV</span>
+                    <h3>Painel de TV e Sala</h3>
+                    <p>
+                      Fixação segura de painéis de TV, racks e painéis ripados com acabamento alinhado e iluminação embutida.
+                    </p>
+                  </div>
+                </div>
+              </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="12" rx="2"/>
-                <path d="M8 20h8"/>
-                <path d="M12 16v4"/>
-              </svg>
-            </div>
-            <h3>Painéis de TV e Salas</h3>
-            <p>
-              Fixação de painéis de TV, painéis ripados, racks, estantes, aparadores e mesas de jantar com nivelamento perfeito.
-            </p>
-          </article>
+              <!-- Slide 3: Mesa / Mesa de Jantar -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="3 de 7: Mesa e Mesa de Jantar">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/mesa-jantar.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/mesa-jantar.jpg"
+                        alt="Mesa de jantar montada e nivelada com estrutura reforçada"
+                        width="720"
+                        height="1280"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Sala de Jantar</span>
+                    <h3>Mesa / Mesa de Jantar</h3>
+                    <p>
+                      Montagem e nivelamento de mesas com estrutura reforçada e encaixe preciso.
+                    </p>
+                  </div>
+                </div>
+              </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="4" width="18" height="4" rx="1"/>
-                <path d="M5 8v12"/>
-                <path d="M19 8v12"/>
-                <path d="M5 13h14"/>
-              </svg>
-            </div>
-            <h3>Escritório e Home Office</h3>
-            <p>
-              Montagem de escrivaninhas, mesas em L, estações de trabalho, estantes para livros, arquivos e cadeiras ergonômicas.
-            </p>
-          </article>
+              <!-- Slide 4: Guarda-Roupa (foto 1 - estrutura) -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="4 de 7: Guarda-Roupa e Closet estrutura">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/guarda-roupa-1.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/guarda-roupa-1.jpg"
+                        alt="Estrutura interna de guarda-roupa montada com divisórias e gavetas alinhadas"
+                        width="720"
+                        height="1280"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                    <span class="portfolio-variation">Estrutura interna</span>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Guarda-Roupa</span>
+                    <h3>Guarda-Roupa e Closet</h3>
+                    <p>
+                      Montagem completa de guarda-roupas, incluindo portas, correr, espelhos e alinhamento fino de gavetas.
+                    </p>
+                  </div>
+                </div>
+              </article>
 
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                <line x1="12" y1="22.08" x2="12" y2="12"/>
-              </svg>
+              <!-- Slide 5: Guarda-Roupa (foto 2 - com portas e espelho) -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="5 de 7: Guarda-Roupa e Closet finalizado com portas e espelho">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/guarda-roupa-2.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/guarda-roupa-2.jpg"
+                        alt="Guarda-roupa finalizado com portas instaladas e espelho alinhado"
+                        width="720"
+                        height="1280"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                    <span class="portfolio-variation">Com portas e espelho</span>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Guarda-Roupa</span>
+                    <h3>Guarda-Roupa e Closet</h3>
+                    <p>
+                      Montagem completa de guarda-roupas, incluindo portas, correr, espelhos e alinhamento fino de gavetas.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 6: Cômoda -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="6 de 7: Cômoda">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/comoda.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/comoda.jpg"
+                        alt="Cômoda montada no quarto com gavetas niveladas e fixação firme"
+                        width="720"
+                        height="1280"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Dormitório</span>
+                    <h3>Cômoda</h3>
+                    <p>
+                      Montagem de cômodas e móveis de quarto com fixação firme e gavetas reguladas.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 7: Armário de Cozinha -->
+              <article class="portfolio-slide" aria-roledescription="slide" aria-label="7 de 7: Armário de Cozinha">
+                <div class="portfolio-card">
+                  <div class="portfolio-media">
+                    <picture>
+                      <source srcset="images/portfolio/armario-cozinha.webp" type="image/webp" />
+                      <img
+                        src="images/portfolio/armario-cozinha.jpg"
+                        alt="Armário de cozinha instalado com nivelamento preciso e portas reguladas"
+                        width="720"
+                        height="1280"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                  <div class="portfolio-body">
+                    <span class="portfolio-category">Cozinha</span>
+                    <h3>Armário de Cozinha</h3>
+                    <p>
+                      Instalação de armários de cozinha, balcões e gabinetes com nivelamento preciso e fixação segura na parede.
+                    </p>
+                  </div>
+                </div>
+              </article>
             </div>
-            <h3>Desmontagem e Remontagem</h3>
-            <p>
-              Vai mudar de endereço? Desmontamos seus móveis com cuidado, organizando peças e ferragens para remontagem segura no novo local.
-            </p>
-          </article>
+          </div>
+
+          <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Navegação por slides do portfólio"></div>
+          <span class="sr-only" id="carouselStatus" aria-live="polite"></span>
         </div>
 
         <div class="services-cta-bar">
